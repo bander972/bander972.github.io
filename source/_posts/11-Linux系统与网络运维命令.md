@@ -3,10 +3,12 @@ title: 11 · Linux 系统与网络运维命令
 date: 2026-12-08 15:20:50
 author: 矢量薄荷
 categories:
-  - 学习
-  - Kimi应用会话
+  - 系统与内核
+  - Linux 运维
 tags:
   - Linux
+  - 运维
+  - 网络
 description: 11 · Linux 系统与网络运维命令
 ---
 

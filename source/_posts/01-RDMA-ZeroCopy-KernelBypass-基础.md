@@ -3,10 +3,12 @@ title: 01 - RDMA / Zero Copy / Kernel Bypass 基础知识
 date: 2026-12-08 11:41:46
 author: 矢量薄荷
 categories:
-  - 学习
-  - 知识库
+  - 高性能网络
+  - 零拷贝与内核旁路
 tags:
   - RDMA
+  - 零拷贝
+  - 内核旁路
 description: 01 - RDMA / Zero Copy / Kernel Bypass 基础知识
 ---
 
@@ -110,9 +112,9 @@ GPU Direct RDMA 是极致形式：RNIC 通过 PCIe P2P DMA 直接读写 GPU 显�
 
 最实际方案：VMware/Hyper-V 创建 Linux 虚拟机，**PCIe 直通**把 ConnectX 网卡给虚拟机，Linux 里装 MLNX_OFED 获得完整 RDMA 能力。或者仅把网卡当高速以太网卡用（10/25GbE 普通驱动即可接近线速）。
 
-## 7. 内核 Bypass / 零拷贝 Demo（工作区代码）
+## 7. 内核 Bypass / 零拷贝 Demo
 
-工作区 `C:\Users\admin\Documents\kimi\workspace\` 下交付了 5 个文件：
+完整源码已上传 GitHub：[demos/zero-copy-kernel-bypass](https://github.com/bander972/bander972.github.io/tree/main/demos/zero-copy-kernel-bypass)，交付了 5 个文件：
 
 | 文件 | 内容 | 环境 |
 |---|---|---|

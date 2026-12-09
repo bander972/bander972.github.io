@@ -3,11 +3,12 @@ title: 10 · ARM SIMD（NEON/SVE/SME）与 GEMM 优化
 date: 2026-12-08 15:20:01
 author: 矢量薄荷
 categories:
-  - 学习
-  - Kimi应用会话
+  - 性能优化
+  - ARM SIMD
 tags:
   - ARM
-  - 算法
+  - NEON
+  - GEMM
 description: 10 · ARM SIMD（NEON/SVE/SME）与 GEMM 优化
 ---
 

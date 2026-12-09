@@ -3,10 +3,11 @@ title: 开发工作流与 Git 规范
 date: 2026-12-04 11:06:30
 author: 矢量薄荷
 categories:
-  - 学习
-  - 开发经验
+  - 工程方法论
+  - 开发工作流
 tags:
-  - 技术笔记
+  - Git
+  - 工作流
 description: 开发工作流与 Git 规范
 ---
 

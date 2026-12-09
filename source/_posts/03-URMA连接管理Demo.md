@@ -3,14 +3,18 @@ title: URMA 连接管理 Demo 系列
 date: 2026-12-03 19:36:34
 author: 矢量薄荷
 categories:
-  - 学习
-  - 项目档案
+  - 高性能网络
+  - RDMA/URMA
 tags:
   - RDMA
+  - URMA
+  - Demo
 description: URMA 连接管理 Demo 系列
 ---
 
 ## 1. 定位
+
+> 源码仓库：[atomgit.com/XeonYZhang/umdk](https://atomgit.com/XeonYZhang/umdk)（连接管理 Demo 位于仓库内，含 `ub_event_conn_*.cpp` 系列文件）
 
 一组 A/B 对照实验：**数据面完全相同**，只对比管理通道的实现代价与收益。
 

@@ -3,10 +3,12 @@ title: 07 - MPI / UCX / UMDK 环境搭建
 date: 2026-12-08 11:44:58
 author: 矢量薄荷
 categories:
-  - 学习
-  - 知识库
+  - 高性能网络
+  - 环境搭建
 tags:
-  - 技术笔记
+  - MPI
+  - UCX
+  - UMDK
 description: 07 - MPI / UCX / UMDK 环境搭建
 ---
 

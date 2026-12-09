@@ -3,10 +3,11 @@ title: ubs-mem（用户态内存服务）
 date: 2026-12-03 19:36:37
 author: 矢量薄荷
 categories:
-  - 学习
-  - 项目档案
+  - 高性能网络
+  - RDMA/URMA
 tags:
-  - 技术笔记
+  - RDMA
+  - 内存服务
 description: ubs-mem（用户态内存服务）
 ---
 

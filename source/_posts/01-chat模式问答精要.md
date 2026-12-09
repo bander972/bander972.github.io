@@ -3,10 +3,11 @@ title: chat 模式问答精要
 date: 2026-12-07 10:19:45
 author: 矢量薄荷
 categories:
-  - 学习
-  - Kimi应用会话
+  - 工程方法论
+  - AI 协作
 tags:
-  - 技术笔记
+  - AI协作
+  - chat模式
 description: chat 模式问答精要
 ---
 

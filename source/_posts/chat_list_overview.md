@@ -3,10 +3,11 @@ title: chat 会话列表（云端拉取，共 90 条）
 date: 2026-12-08 11:57:15
 author: 矢量薄荷
 categories:
-  - 学习
-  - Kimi应用会话
+  - 工程方法论
+  - 索引
 tags:
-  - 技术笔记
+  - 索引
+  - 会话列表
 description: chat 会话列表（云端拉取，共 90 条）
 ---
 

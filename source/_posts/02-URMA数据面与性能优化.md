@@ -3,11 +3,12 @@ title: URMA 数据面与性能优化
 date: 2026-12-03 19:36:58
 author: 矢量薄荷
 categories:
-  - 学习
-  - 技术专题
+  - 高性能网络
+  - RDMA/URMA
 tags:
   - RDMA
-  - RPC
+  - 数据面
+  - 性能优化
 description: URMA 数据面与性能优化
 ---
 

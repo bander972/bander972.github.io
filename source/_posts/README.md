@@ -3,10 +3,10 @@ title: 计算机 / 程序员知识库
 date: 2026-12-08 15:22:23
 author: 矢量薄荷
 categories:
-  - 学习
-  - 知识库
+  - 工程方法论
+  - 索引
 tags:
-  - 技术笔记
+  - 索引
 description: 计算机 / 程序员知识库
 ---
 
@@ -50,10 +50,14 @@ description: 计算机 / 程序员知识库
 - **WR 批量 doorbell 是最重要的单点优化**：batch=16 时单核吞吐 +27%（80 → 101.6 Mops）。
 - **GCC 12 兼容性坑**：显式特化内不能用 template-id 声明构造/析构（`~Task<void>()` → `~Task()`）；`posix_memalign` 在 MinGW 不存在，需平台分流。
 
-## 关联工作区产物
+## 关联 Demo / 源码仓库
 
-- 内核 Bypass / 零拷贝 demo 代码：本地工作区（`zero_copy_demo.c`、`kernel_bypass_demo.c`、`fast_file_server.c`、`demo_concepts.py`、`Makefile`）
-- 离海最远点算法：`farthest_from_sea.py` + 效果图 `farthest_japan.png` / `farthest_france.png`
-- 扫雷游戏：`minesweeper/` 目录
-- MPI/UCX/UMDK 源码与构建脚本：本地源码目录
-- URMA-fbthrift 项目：本地 `fbthrift-demo` 目录（含 `BUILD_GUIDE.md` 真机验证 checklist）
+**本仓库 demos/ 目录**（已随仓库上传）：
+- 内核 Bypass / 零拷贝 demo：[demos/zero-copy-kernel-bypass](https://github.com/bander972/bander972.github.io/tree/main/demos/zero-copy-kernel-bypass)（`zero_copy_demo.c`、`kernel_bypass_demo.c`、`fast_file_server.c`、`demo_concepts.py`、`Makefile`）
+- 离海最远点算法：[demos/farthest-from-sea](https://github.com/bander972/bander972.github.io/tree/main/demos/farthest-from-sea)（`farthest_from_sea.py` + 效果图 `farthest_japan.png` / `farthest_france.png` + 地理数据）
+- 扫雷游戏：[demos/minesweeper](https://github.com/bander972/bander972.github.io/tree/main/demos/minesweeper)（`index.html` + `server.js`）
+
+**外部源码仓库**（URMA / 高性能通信相关改造）：
+- UMDK / URMA 协议栈：[atomgit.com/XeonYZhang/umdk](https://atomgit.com/XeonYZhang/umdk)（含 fbthrift-demo、rpc-demo、连接管理 Demo，含 `BUILD_GUIDE.md` 真机验证 checklist）
+- Mercury HPC：[gitee.com/XeonYZhang/mecury-hpc](https://gitee.com/XeonYZhang/mecury-hpc)（Examples / Documentation / Testing）
+- UCX：[gitee.com/XeonYZhang/ucx](https://gitee.com/XeonYZhang/ucx)（含 UB 能力评估文档）

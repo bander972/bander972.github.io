@@ -3,10 +3,12 @@ title: UMDK / URMA 协议栈
 date: 2026-12-03 19:36:16
 author: 矢量薄荷
 categories:
-  - 学习
-  - 项目档案
+  - 高性能网络
+  - RDMA/URMA
 tags:
   - RDMA
+  - UMDK
+  - URMA
 description: UMDK / URMA 协议栈
 ---
 
@@ -14,7 +16,7 @@ description: UMDK / URMA 协议栈
 
 UMDK（Ubiquitous Memory Development Kit）是面向 UB / URMA 的统一内存通信开发套件源码仓库，覆盖用户态驱动、内核态 ubcore、示例工具与性能测试工具。
 
-本机路径：`d:\umdk`（当前目录已不在本机，内容依据 Trae 对话记忆整理）
+源码仓库：[atomgit.com/XeonYZhang/umdk](https://atomgit.com/XeonYZhang/umdk)（UMDK / URMA 协议栈，含 fbthrift-demo、rpc-demo、连接管理 Demo 等改造）
 技术栈：C / C++20、CMake、GCC / Clang、folly / wangle / fizz / fbthrift、Linux、ARM(aarch64) 与 x86。
 
 ## 2. 主要工作内容

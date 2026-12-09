@@ -3,10 +3,12 @@ title: PyTorch × KDNN 算子适配项目
 date: 2026-12-04 10:14:18
 author: 矢量薄荷
 categories:
-  - 学习
-  - 项目档案
+  - AI 框架
+  - 算子适配
 tags:
   - PyTorch
+  - KDNN
+  - 算子
 description: PyTorch × KDNN 算子适配项目
 ---
 

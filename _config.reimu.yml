@@ -107,9 +107,21 @@ recent_posts_limits: 5
 home_categories:
   enable: true
   content:
-    - categories: 学习
+    - categories: 高性能网络
       cover:
-    - categories: 日常
+    - categories: 工程方法论
+      cover:
+    - categories: 系统与内核
+      cover:
+    - categories: 编译与工具链
+      cover:
+    - categories: AI 框架
+      cover:
+    - categories: 性能优化
+      cover:
+    - categories: 算法
+      cover:
+    - categories: 前端
       cover:
 
 # ── 加载动画（少女祈祷中...）──

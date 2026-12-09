@@ -3,11 +3,12 @@ title: PyTorch 编译栈与自定义算子
 date: 2026-12-04 10:12:33
 author: 矢量薄荷
 categories:
-  - 学习
-  - 技术专题
-tags:
-  - C++
+  - AI 框架
   - PyTorch
+tags:
+  - PyTorch
+  - 自定义算子
+  - 编译
 description: PyTorch 编译栈与自定义算子
 ---
 

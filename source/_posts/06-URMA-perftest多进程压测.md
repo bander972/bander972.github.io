@@ -3,10 +3,12 @@ title: 06 - URMA perftest 单设备多进程压测
 date: 2026-12-08 11:44:58
 author: 矢量薄荷
 categories:
-  - 学习
-  - 知识库
+  - 高性能网络
+  - RDMA/URMA
 tags:
   - RDMA
+  - 性能测试
+  - 压测
 description: 06 - URMA perftest 单设备多进程压测
 ---
 

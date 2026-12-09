@@ -3,10 +3,12 @@ title: 09 · PyTorch 源码与算子
 date: 2026-12-08 15:18:57
 author: 矢量薄荷
 categories:
-  - 学习
-  - Kimi应用会话
+  - AI 框架
+  - PyTorch
 tags:
   - PyTorch
+  - 源码
+  - 算子
 description: 09 · PyTorch 源码与算子
 ---
 

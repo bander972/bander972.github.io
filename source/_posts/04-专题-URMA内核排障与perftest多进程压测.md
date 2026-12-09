@@ -3,10 +3,12 @@ title: 专题：URMA 内核排障与 perftest 多进程压测
 date: 2026-12-07 10:20:31
 author: 矢量薄荷
 categories:
-  - 学习
-  - Kimi应用会话
+  - 高性能网络
+  - RDMA/URMA
 tags:
   - RDMA
+  - 性能测试
+  - 排错
 description: 专题：URMA 内核排障与 perftest 多进程压测
 ---
 

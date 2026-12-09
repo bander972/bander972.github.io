@@ -3,10 +3,12 @@ title: 04 - 高性能 RPC 性能优化方法论（Frontend / Backend Bound）
 date: 2026-12-08 11:43:49
 author: 矢量薄荷
 categories:
-  - 学习
-  - 知识库
+  - 高性能网络
+  - RPC 与 FBThrift
 tags:
   - RPC
+  - 性能优化
+  - 方法论
 description: 04 - 高性能 RPC 性能优化方法论（Frontend / Backend Bound）
 ---
 

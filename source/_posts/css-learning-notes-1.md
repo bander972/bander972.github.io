@@ -3,9 +3,8 @@ title: CSS 学习记录（上）
 date: 2019-11-09 14:00:00
 author: 矢量薄荷
 categories:
-  - 学习
-  - 编程
   - 前端
+  - CSS
 tags:
   - CSS
   - 基础

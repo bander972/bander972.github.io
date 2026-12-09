@@ -3,10 +3,11 @@ title: LD_PRELOAD 网络劫持与零拷贝实验
 date: 2026-12-04 10:14:39
 author: 矢量薄荷
 categories:
-  - 学习
-  - 项目档案
+  - 系统与内核
+  - 动态装载与链接
 tags:
-  - RDMA
+  - LD_PRELOAD
+  - 零拷贝
   - Linux
 description: LD_PRELOAD 网络劫持与零拷贝实验
 ---

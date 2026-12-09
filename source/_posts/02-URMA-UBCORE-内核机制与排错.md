@@ -3,10 +3,13 @@ title: 02 - URMA / UBCORE 内核机制与排错
 date: 2026-12-08 11:42:12
 author: 矢量薄荷
 categories:
-  - 学习
-  - 知识库
+  - 高性能网络
+  - RDMA/URMA
 tags:
   - RDMA
+  - URMA
+  - 内核
+  - 排错
 description: 02 - URMA / UBCORE 内核机制与排错
 ---
 

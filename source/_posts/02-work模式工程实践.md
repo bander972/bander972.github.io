@@ -3,10 +3,11 @@ title: work 模式工程实践
 date: 2026-12-07 10:19:59
 author: 矢量薄荷
 categories:
-  - 学习
-  - Kimi应用会话
+  - 工程方法论
+  - AI 协作
 tags:
-  - 技术笔记
+  - AI协作
+  - work模式
 description: work 模式工程实践
 ---
 

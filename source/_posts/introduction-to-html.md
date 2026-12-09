@@ -3,9 +3,8 @@ title: Introduction to HTML
 date: 2019-10-10 10:00:00
 author: 矢量薄荷
 categories:
-  - 学习
-  - 编程
   - 前端
+  - HTML
 tags:
   - HTML
   - 基础

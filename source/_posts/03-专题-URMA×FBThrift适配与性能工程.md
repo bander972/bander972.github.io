@@ -3,11 +3,13 @@ title: 专题：URMA × FBThrift 适配与性能工程
 date: 2026-12-07 10:20:18
 author: 矢量薄荷
 categories:
-  - 学习
-  - Kimi应用会话
+  - 高性能网络
+  - RPC 与 FBThrift
 tags:
   - RDMA
   - RPC
+  - FBThrift
+  - 性能优化
 description: 专题：URMA × FBThrift 适配与性能工程
 ---
 

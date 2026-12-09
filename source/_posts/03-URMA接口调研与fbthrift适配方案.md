@@ -3,11 +3,12 @@ title: 03 - URMA 接口调研与 fbthrift 适配方案
 date: 2026-12-08 11:42:51
 author: 矢量薄荷
 categories:
-  - 学习
-  - 知识库
+  - 高性能网络
+  - RPC 与 FBThrift
 tags:
   - RDMA
   - RPC
+  - FBThrift
 description: 03 - URMA 接口调研与 fbthrift 适配方案
 ---
 

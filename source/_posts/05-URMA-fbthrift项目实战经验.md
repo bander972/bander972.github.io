@@ -3,15 +3,17 @@ title: 05 - URMA-fbthrift 项目实战经验
 date: 2026-12-08 11:44:31
 author: 矢量薄荷
 categories:
-  - 学习
-  - 知识库
+  - 高性能网络
+  - RPC 与 FBThrift
 tags:
   - RDMA
   - RPC
+  - FBThrift
+  - 实战
 description: 05 - URMA-fbthrift 项目实战经验
 ---
 
-> 项目位置：本地 `fbthrift-demo` 目录。涉及 GCC 12 修复、提交审查、shared JFR 改造、目录迁移、真机 checklist。
+> 源码仓库：[atomgit.com/XeonYZhang/umdk](https://atomgit.com/XeonYZhang/umdk)（`fbthrift-demo` 目录，含 GCC 12 修复、提交审查、shared JFR 改造、真机 checklist）
 
 ## 1. GCC 12 编译修复经验
 

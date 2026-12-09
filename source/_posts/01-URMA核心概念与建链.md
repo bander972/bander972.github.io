@@ -3,10 +3,12 @@ title: URMA 核心概念与建链
 date: 2026-12-03 19:36:49
 author: 矢量薄荷
 categories:
-  - 学习
-  - 技术专题
+  - 高性能网络
+  - RDMA/URMA
 tags:
   - RDMA
+  - URMA
+  - 建链
 description: URMA 核心概念与建链
 ---
 

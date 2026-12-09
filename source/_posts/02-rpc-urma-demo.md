@@ -3,11 +3,12 @@ title: rpc-urma-demo（UB / TCP RPC 性能测试）
 date: 2026-12-03 19:36:25
 author: 矢量薄荷
 categories:
-  - 学习
-  - 项目档案
+  - 高性能网络
+  - RPC 与 FBThrift
 tags:
   - RDMA
   - RPC
+  - 性能测试
 description: rpc-urma-demo（UB / TCP RPC 性能测试）
 ---
 
@@ -15,8 +16,7 @@ description: rpc-urma-demo（UB / TCP RPC 性能测试）
 
 从 `umdk/rpc-demo` 子目录拆分出的独立仓库，用于基于 UB（URMA）与 TCP 的 RPC Echo 性能对比测试。
 
-- 本机路径：`d:\demo\rpc\rpc-urma-demo`（已不在本机）
-- 远程仓库：GitCode / AtomGit `rpc-urma-demo`
+- 源码仓库：[atomgit.com/XeonYZhang/umdk](https://atomgit.com/XeonYZhang/umdk)（`rpc-demo` 子目录，后 `git subtree split` 拆分为独立分支）
 - 技术栈：C++20、CMake、URMA API、POSIX socket、epoll
 
 ## 2. 功能矩阵
