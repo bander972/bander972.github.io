@@ -13,7 +13,7 @@ description: ubs-mem（用户态内存服务）
 
 ## 1. 项目定位
 
-`d:\ubs-mem` 是一个用户态内存服务工程，不是 ubcore 内核模块。
+`ubs-mem` 是一个用户态内存服务工程，不是 ubcore 内核模块。详见 [atomgit.com/XeonYZhang/umdk](https://atomgit.com/XeonYZhang/umdk)。
 
 ## 2. 模块与命名
 
