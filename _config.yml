@@ -1,0 +1,110 @@
+# ─────────────────────────────────────────────
+# Hexo 站点配置 —— 个人知识库 / 博客
+# 主题: hexo-theme-reimu (博丽灵梦二次元风格)
+# ─────────────────────────────────────────────
+
+# 站点信息（改成你自己的）
+title: 我的知识小屋
+subtitle: 记录学习与生活
+description: 个人知识库 / 博客
+keywords: 知识库,博客,学习笔记
+author: 矢量薄荷
+language: zh-CN
+timezone: Asia/Shanghai
+
+# URL —— 部署到 GitHub Pages 后改成你的地址
+# 格式: https://<用户名>.github.io  或  https://<用户名>.github.io/<仓库名>
+url: https://bander972.github.io
+permalink: :year/:month/:day/:title/
+permalink_defaults:
+pretty_urls:
+  trailing_index: true
+  trailing_html: true
+
+# 目录
+source_dir: source
+public_dir: public
+tag_dir: tags
+archive_dir: archives
+category_dir: categories
+code_dir: downloads/code
+i18n_dir: :lang
+skip_render:
+
+# 写作
+new_post_name: :title.md
+default_layout: post
+titlecase: false
+external_link:
+  enable: true
+  field: site
+  exclude: ""
+filename_case: 0
+render_drafts: false
+post_asset_folder: true   # 每篇文章自动生成同名资源文件夹，方便放图片
+relative_link: false
+future: true
+syntax_highlighter: highlight.js
+
+# 主页分页
+index_generator:
+  path: ""
+  per_page: 10
+  order_by: -date
+
+# 分类 / 标签
+default_category: uncategorized
+category_map:
+tag_map:
+
+# 日期格式
+date_format: YYYY-MM-DD
+time_format: HH:mm:ss
+
+# 分页
+per_page: 10
+pagination_dir: page
+
+# 主题 —— 通过 npm 安装，用 _config.reimu.yml 覆盖主题配置
+theme: reimu
+
+# 部署交给 GitHub Actions，这里不动
+deploy:
+  type: ""
+
+# ─────────────────────────────────────────────
+# 插件配置
+# ─────────────────────────────────────────────
+
+# 归档生成
+archive_generator:
+  per_page: 20
+  yearly: true
+  monthly: true
+  daily: false
+
+# 分类生成
+category_generator:
+  per_page: 20
+
+# 标签生成
+tag_generator:
+  per_page: 20
+
+# RSS / Atom 订阅（hexo-generator-feed）
+feed:
+  enable: true
+  type: atom
+  path: atom.xml
+  limit: 20
+  content: true
+  content_limit: 140
+  content_limit_delim: " "
+
+# 本地全文搜索（hexo-generator-searchdb）
+# 对应主题里的 generator_search
+search:
+  path: search.xml
+  field: post
+  content: true
+  format: html

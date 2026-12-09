@@ -1,0 +1,7 @@
+# 随机封面图 URL 列表 —— 文章未指定 cover 时从这里随机选
+# 可以填你的图片外链地址，比如：
+# - https://example.com/cover1.webp
+# - https://example.com/cover2.webp
+# 留空则回退到全局 banner 图
+
+# - https://cdn.jsdelivr.net/gh/example/covers/cover1.webp

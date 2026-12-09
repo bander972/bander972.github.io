@@ -1,0 +1,33 @@
+{
+  "name": "my-wiki",
+  "version": "1.0.0",
+  "private": true,
+  "description": "个人知识库 / 博客 —— Hexo + Reimu 二次元主题，单仓库，分类分级，GitHub Actions 自动部署",
+  "scripts": {
+    "build": "hexo generate",
+    "clean": "hexo clean",
+    "deploy": "hexo deploy",
+    "server": "hexo server"
+  },
+  "hexo": {
+    "version": "8.1.2"
+  },
+  "dependencies": {
+    "hexo": "^8.1.2",
+    "hexo-cli": "^4.3.2",
+    "hexo-generator-archive": "^2.0.0",
+    "hexo-generator-category": "^2.0.0",
+    "hexo-generator-feed": "^4.0.0",
+    "hexo-generator-searchdb": "^1.5.0",
+    "hexo-generator-tag": "^2.0.0",
+    "hexo-renderer-ejs": "^2.0.0",
+    "hexo-renderer-marked": "^7.0.1",
+    "hexo-renderer-pug": "^3.0.0",
+    "hexo-renderer-stylus": "^3.0.0",
+    "hexo-theme-reimu": "^1.12.6",
+    "hexo-wordcount": "^6.0.1"
+  },
+  "devDependencies": {
+    "hexo-server": "^3.0.0"
+  }
+}

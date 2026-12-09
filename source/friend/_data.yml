@@ -1,0 +1,17 @@
+# 友链数据文件 —— Reimu 主题会读取这个文件生成友链卡片
+# 每个友链一个条目，格式如下
+
+- name: YiLieNan の 小屋
+  url: https://yilienan.github.io/
+  avatar: # 头像 URL，留空用默认
+  description: 参考站点，同为 Reimu 主题
+
+- name: Hexo
+  url: https://hexo.io/
+  avatar:
+  description: 本站驱动引擎
+
+- name: hexo-theme-reimu
+  url: https://github.com/D-Sketon/hexo-theme-reimu
+  avatar:
+  description: 本站主题
