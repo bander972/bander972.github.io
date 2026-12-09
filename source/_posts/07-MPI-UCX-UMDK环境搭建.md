@@ -14,15 +14,15 @@ description: 07 - MPI / UCX / UMDK 环境搭建
 
 | 项目 | 版本 | 源码位置 |
 |---|---|---|
-| Open MPI | v5.0.11 | `D:\学习+demo\ucx\ompi` |
-| UCX | v1.22.0 | `D:\学习+demo\ucx\ucx` |
-| UMDK | v26.06.0_CAM | `D:\学习+demo\ucx\umdk` |
+| Open MPI | v5.0.11 | 本地 `ompi` 目录 |
+| UCX | v1.22.0 | 本地 `ucx` 目录 |
+| UMDK | v26.06.0_CAM | 本地 `umdk` 目录 |
 
 均为浅克隆（shallow clone），HEAD 已核对到指定 tag，已拉取所需子模块。
 
 ## 2. 编译安装脚本设计
 
-脚本位置：`D:\学习+demo\ucx\build-scripts\`（`build.sh` + `env.sh`）。
+脚本位置：本地 `build-scripts/` 目录（`build.sh` + `env.sh`）。
 
 **构建原则**：
 - UCX 和 Open MPI 安装到**本地前缀**（不污染系统），Open MPI 显式启用该 UCX。

@@ -11,7 +11,7 @@ tags:
 description: 05 - URMA-fbthrift 项目实战经验
 ---
 
-> 项目位置：`D:\项目\umdk\fbthrift-demo\`。涉及 GCC 12 修复、提交审查、shared JFR 改造、目录迁移、真机 checklist。
+> 项目位置：本地 `fbthrift-demo` 目录。涉及 GCC 12 修复、提交审查、shared JFR 改造、目录迁移、真机 checklist。
 
 ## 1. GCC 12 编译修复经验
 
@@ -74,7 +74,7 @@ description: 05 - URMA-fbthrift 项目实战经验
 
 ## 5. 代码迁移经验（URMA-fbthrift 骨架移到独立目录）
 
-把骨架代码从混合的 UMDK 仓库根目录迁移到 `D:\项目\umdk\fbthrift-demo`（16 个文件）：
+把骨架代码从混合的 UMDK 仓库根目录迁移到 `fbthrift-demo` 目录（16 个文件）：
 
 - **已跟踪文件用 `git mv`**：保留 git 历史，status 显示 rename。
 - **CMakeLists.txt 全用相对路径**（`${CMAKE_SOURCE_DIR}/include`、`src/demo.cpp`）：目录结构原样保留则无需修改即可 `cmake ..`。

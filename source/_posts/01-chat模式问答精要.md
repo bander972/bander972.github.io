@@ -148,7 +148,7 @@ BIOS / UEFI 固件           ← 上电先跑，负责初始化与引导
 
 会话结论：**默认本地存储，不跨机同步**。
 
-- 桌面端/插件数据在 `%APPDATA%` 下（本机实测：`kimi-desktop\daimon-share\daimon\...` 与 `~/.kimi-code\sessions`）。
+- 桌面端/插件数据在 `%APPDATA%` 下（本机实测：AI 助手的数据目录与插件 sessions 目录）。
 - VS Code 插件通常落在 `%APPDATA%\Code\User\globalStorage\<插件id>\`。
 - VS Code Settings Sync **不同步**这类聊天历史。
 - 跨机只能手动拷贝数据目录，或把关键产物落到 Git / 云盘。

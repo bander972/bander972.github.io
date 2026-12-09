@@ -52,8 +52,8 @@ description: 计算机 / 程序员知识库
 
 ## 关联工作区产物
 
-- 内核 Bypass / 零拷贝 demo 代码：`C:\Users\admin\Documents\kimi\workspace\`（`zero_copy_demo.c`、`kernel_bypass_demo.c`、`fast_file_server.c`、`demo_concepts.py`、`Makefile`）
-- 离海最远点算法：`workspace\farthest_from_sea.py` + 效果图 `farthest_japan.png` / `farthest_france.png`
-- 扫雷游戏：`workspace\minesweeper\`
-- MPI/UCX/UMDK 源码与构建脚本：`D:\学习+demo\ucx\`
-- URMA-fbthrift 项目：`D:\项目\umdk\fbthrift-demo\`（含 `BUILD_GUIDE.md` 真机验证 checklist）
+- 内核 Bypass / 零拷贝 demo 代码：本地工作区（`zero_copy_demo.c`、`kernel_bypass_demo.c`、`fast_file_server.c`、`demo_concepts.py`、`Makefile`）
+- 离海最远点算法：`farthest_from_sea.py` + 效果图 `farthest_japan.png` / `farthest_france.png`
+- 扫雷游戏：`minesweeper/` 目录
+- MPI/UCX/UMDK 源码与构建脚本：本地源码目录
+- URMA-fbthrift 项目：本地 `fbthrift-demo` 目录（含 `BUILD_GUIDE.md` 真机验证 checklist）
