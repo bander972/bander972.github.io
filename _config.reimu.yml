@@ -108,21 +108,21 @@ home_categories:
   enable: true
   content:
     - categories: 高性能网络
-      cover:
+      cover: /covers/cover1.webp
     - categories: 工程方法论
-      cover:
+      cover: /covers/cover2.webp
     - categories: 系统与内核
-      cover:
+      cover: /covers/cover3.webp
     - categories: 编译与工具链
-      cover:
+      cover: /covers/cover4.webp
     - categories: AI 框架
-      cover:
+      cover: /covers/cover5.webp
     - categories: 性能优化
-      cover:
+      cover: /covers/cover6.webp
     - categories: 算法
-      cover:
+      cover: /covers/cover7.webp
     - categories: 前端
-      cover:
+      cover: /covers/cover8.webp
 
 # ── 加载动画（少女祈祷中...）──
 preloader:

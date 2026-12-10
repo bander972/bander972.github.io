@@ -1,5 +1,3 @@
-# 随机封面图 —— 千早愛音
+# 随机封面图 —— 千早愛音二创
 # 文章未指定 cover 时从这里随机选
-- /data/covers/cover1.webp
-- /data/covers/cover2.webp
-- /data/covers/cover3.webp
+# 注：source/_data/covers/ 文件夹中的图片会被主题自动收集为 /covers/<file>，无需在此重复列出

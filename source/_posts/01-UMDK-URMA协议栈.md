@@ -71,7 +71,7 @@ UMDK（Ubiquitous Memory Development Kit）是面向 UB / URMA 的统一内存�
 
 ### 2.4 rpc-demo 子项目（2026-10-30 起）
 
-在 `umdk/rpc-demo` 下从零搭建 UB/TCP RPC 性能测试 demo，后独立拆分为 `rpc-urma-demo` 仓库，详见 [rpc-urma-demo 项目档案](./02-rpc-urma-demo.md)。
+在 `umdk/rpc-demo` 下从零搭建 UB/TCP RPC 性能测试 demo，后独立拆分为 `rpc-urma-demo` 仓库，详见 [rpc-urma-demo 项目档案](/2026/12/03/02-rpc-urma-demo/)。
 
 ### 2.5 urma_perftest 使用与排障（2026-11-17 起）
 
@@ -82,7 +82,7 @@ UMDK（Ubiquitous Memory Development Kit）是面向 UB / URMA 的统一内存�
 
 ### 2.6 连接管理 Demo 系列（2026-11-17 ~ 12-03）
 
-`ub_event_conn_demo.cpp`、`ub_tcp_conn_demo.cpp`、`ub_event_conn_tuned_demo.cpp`、`ub_event_conn_fast_demo.cpp` 以及 `ub_event_conn_lat_demo`，详见 [URMA 连接管理 Demo](./03-URMA连接管理Demo.md)。
+`ub_event_conn_demo.cpp`、`ub_tcp_conn_demo.cpp`、`ub_event_conn_tuned_demo.cpp`、`ub_event_conn_fast_demo.cpp` 以及 `ub_event_conn_lat_demo`，详见 [URMA 连接管理 Demo](/2026/12/03/03-URMA连接管理Demo/)。
 
 ### 2.7 URMA 接口调研
 
