@@ -123,6 +123,8 @@ home_categories:
       cover: /covers/cover7.webp
     - categories: 前端
       cover: /covers/cover8.webp
+    - categories: 高性能计算
+      cover: /covers/cover9.webp
 
 # ── 加载动画（少女祈祷中...）──
 preloader:
